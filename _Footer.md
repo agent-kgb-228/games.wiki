@@ -1,1 +1,1 @@
-© 2020-2021LLC Non-profit organization "USSR". All rights reserved.
+© 2020-2021 LLC Non-profit organization "USSR". All rights reserved.
