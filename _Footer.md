@@ -1,0 +1,1 @@
+© 2020-2021 LLC "USSR". All rights reserved.
